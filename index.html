@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>studio-jang</title>
+  <link rel="icon" type="image/png" href="bgO-white.PNG" />
+  <link rel="preload" href="./NemoBandeut-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face {
+      font-family: 'Nemobandeut';
+      src: url('./NemoBandeut-Regular.woff2') format('woff2'),
+           url('https://jsdelivr.net') format('woff2');
+      font-weight: 400;
+      font-display: swap;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #fff;
+      color: #111;
+      font-family: 'Nemobandeut', sans-serif;
+      text-align: center;
+    }
+    img {
+      display: block;
+      width: min(240px, 50vw);
+      aspect-ratio: 1;
+      object-fit: contain;
+      margin: 0 auto 24px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    p {
+      font-size: 14px;
+      color: #666;
+      letter-spacing: 0.14em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="bgO-white.PNG" alt="studio-jang" width="240" height="240" decoding="async" fetchpriority="high" />
+    <h1>스튜디오 장</h1>
+    <p>studio-jang</p>
+  </main>
+</body>
+</html>
